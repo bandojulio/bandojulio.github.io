@@ -4,85 +4,242 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-	<title>Julio Bando | Executivo e Arquiteto de TI · Engenharia de Plataforma</title>
-	<meta name="description" content="Julio Bando, Senior Expert Architect na F1RST / Santander. Mais de 16 anos em arquitetura de soluções, engenharia de plataforma, cloud e AI-DLC nos setores financeiro, varejo e telecomunicações.">
+	<title>Julio Bando | Arquiteto de TI e Líder de Engenharia de Plataforma</title>
+	<meta name="description" content="Julio Bando, Senior Expert Architect na F1RST / Santander. Mais de 16 anos conectando estratégia de negócio a engenharia de plataforma, cloud e AI-DLC no setor financeiro.">
+	<link rel="canonical" href="https://bandojulio.github.io/">
+	<meta name="author" content="Julio Bando">
+	<meta name="color-scheme" content="light dark">
+	<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
+	<meta name="theme-color" content="#0c111b" media="(prefers-color-scheme: dark)">
 
 	<meta property="og:type" content="profile">
-	<meta property="og:title" content="Julio Bando | Executivo e Arquiteto de TI">
-	<meta property="og:description" content="Engenharia de plataforma, cloud e AI-DLC em escala no setor financeiro.">
+	<meta property="og:locale" content="pt_BR">
+	<meta property="og:site_name" content="Julio Bando">
+	<meta property="og:title" content="Julio Bando | Arquiteto de TI e Líder de Engenharia de Plataforma">
+	<meta property="og:description" content="Engenharia de plataforma, cloud e AI-DLC em escala no setor financeiro. Palestras no TDC, KCD e AWS Summit.">
 	<meta property="og:url" content="https://bandojulio.github.io/">
-	<meta name="twitter:card" content="summary">
+	<meta property="og:image" content="https://bandojulio.github.io/img/og-image.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Julio Bando, Arquiteto de TI e Líder de Engenharia de Plataforma">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="https://bandojulio.github.io/img/og-image.png">
 
 	<link rel="icon" href="favicon.ico">
+	<link rel="apple-touch-icon" href="img/julio-bando.jpg">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="css/styles.css">
+
+	<!-- Aplica o tema salvo antes da renderização para evitar "flash" de cor -->
+	<script>
+		(function () {
+			try {
+				var t = localStorage.getItem('theme');
+				if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+			} catch (e) {}
+		})();
+	</script>
+
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"name": "Julio Bando",
+		"url": "https://bandojulio.github.io/",
+		"image": "https://bandojulio.github.io/img/julio-bando.jpg",
+		"jobTitle": "Senior Expert Architect",
+		"worksFor": { "@type": "Organization", "name": "F1RST Digital Services (Santander)" },
+		"alumniOf": { "@type": "CollegeOrUniversity", "name": "FATEC São Bernardo do Campo" },
+		"knowsAbout": ["Platform Engineering", "Internal Developer Platforms", "Cloud Architecture", "Kubernetes", "Crossplane", "GitOps", "Open Policy Agent", "AI-DLC", "Amazon Web Services"],
+		"knowsLanguage": ["pt-BR", "en", "es"],
+		"sameAs": [
+			"https://www.linkedin.com/in/bandojulio",
+			"https://github.com/bandojulio",
+			"https://sessionize.com/julio-bando/"
+		]
+	}
+	</script>
 </head>
 <body>
+	<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
 	<header class="nav">
 		<div class="container nav__inner">
-			<a href="#top" class="nav__logo">jb<span>.</span></a>
+			<a href="#top" class="nav__logo" aria-label="Início">jb<span>.</span></a>
 			<nav class="nav__links" aria-label="Navegação principal">
-				<a href="#sobre">Sobre</a>
-				<a href="#trajetoria">Trajetória</a>
 				<a href="#impacto">Impacto</a>
 				<a href="#palestras">Palestras</a>
+				<a href="#trajetoria">Trajetória</a>
 				<a href="#competencias">Competências</a>
 				<a href="#contato" class="nav__cta">Contato</a>
+				<button type="button" class="theme-toggle" id="theme-toggle" aria-label="Alternar tema claro ou escuro">
+					<svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+					<svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+				</button>
 			</nav>
 		</div>
 	</header>
 
 	<main id="top">
 		<!-- Hero -->
-		<section class="hero">
-			<div class="container">
-				<p class="eyebrow">Senior Expert Architect · F1RST / Santander</p>
-				<h1 class="hero__title">Julio Bando</h1>
-				<p class="hero__subtitle">Executivo e Arquiteto de TI</p>
-				<p class="hero__lead">
-					Mais de 16 anos conectando estratégia de negócio à entrega de engenharia nos setores de serviços
-					financeiros, varejo e telecomunicações. Hoje lidero iniciativas de plataforma interna de desenvolvedor
-					e de desenvolvimento orientado por IA (AI-DLC) no Santander.
-				</p>
-				<div class="hero__actions">
-					<a class="btn btn--primary" href="#palestras">Ver palestras e publicações</a>
-					<a class="btn btn--ghost" href="https://www.linkedin.com/in/bandojulio" target="_blank" rel="noopener">LinkedIn</a>
+		<section class="hero" id="conteudo">
+			<div class="container hero__grid">
+				<div class="hero__text">
+					<p class="eyebrow">Senior Expert Architect · F1RST / Santander</p>
+					<h1 class="hero__title">Julio Bando</h1>
+					<p class="hero__subtitle">Conecto estratégia de negócio à engenharia de plataforma para que times entreguem software com mais velocidade e governança.</p>
+					<p class="hero__lead">
+						Executivo e arquiteto de TI com mais de 16 anos em serviços financeiros, varejo e telecomunicações.
+						Hoje lidero iniciativas de plataforma interna de desenvolvedor e de desenvolvimento orientado por IA (<span class="nw">AI-DLC</span>) no Santander.
+					</p>
+					<div class="hero__actions">
+						<a class="btn btn--primary" href="#palestras">Palestras e publicações</a>
+						<a class="btn btn--ghost" href="https://www.linkedin.com/in/bandojulio" target="_blank" rel="noopener">Conectar no LinkedIn</a>
+					</div>
 				</div>
-				<ul class="hero__tags" aria-label="Áreas de atuação">
-					<li>Engenharia de Plataforma</li>
-					<li>Cloud</li>
-					<li>AI-DLC</li>
-					<li>Kubernetes</li>
-					<li>GitOps</li>
-					<li>Liderança Técnica</li>
-				</ul>
+				<figure class="hero__photo">
+					<img src="img/julio-bando.jpg" alt="Foto de Julio Bando" width="446" height="446" fetchpriority="high">
+				</figure>
+			</div>
+
+			<div class="container">
+				<dl class="facts">
+					<div class="fact"><dt>16+ anos</dt><dd>em arquitetura e liderança de tecnologia</dd></div>
+					<div class="fact"><dt>AWS Certified</dt><dd>Solutions Architect – Professional</dd></div>
+					<div class="fact"><dt>Palestrante</dt><dd>TDC, KCD e AWS Summit</dd></div>
+					<div class="fact"><dt>Coautor</dt><dd>AWS Architecture Blog</dd></div>
+				</dl>
+				<p class="logos"><span class="logos__label">Experiência em</span> Santander · AWS · Accenture · Volkswagen · Banco do Brasil · T-Systems</p>
 			</div>
 		</section>
 
-		<!-- Sobre -->
-		<section id="sobre" class="section">
-			<div class="container grid-2">
-				<div>
-					<h2 class="section__title"><span>01</span> Sobre</h2>
+		<!-- Impacto -->
+		<section id="impacto" class="section section--alt">
+			<div class="container">
+				<p class="kicker">Estudo de caso</p>
+				<h2 class="section__title">Catalyst: engenharia de plataforma no Santander</h2>
+				<div class="case">
+					<div class="case__col">
+						<h3>Desafio</h3>
+						<p>Mais de 200 sistemas críticos e um provisionamento de infraestrutura que chegava a 90 dias, com esforço manual para garantir que cada ambiente seguisse a arquitetura definida.</p>
+					</div>
+					<div class="case__col">
+						<h3>Abordagem</h3>
+						<p>Uma plataforma em autosserviço sobre Amazon EKS, com Crossplane como provisionador declarativo, GitOps com Argo CD e políticas com Open Policy Agent, concebida com o AWS Platform Strategy Program.</p>
+					</div>
+					<div class="case__col">
+						<h3>Meu papel</h3>
+						<p>Lidero iniciativas de plataforma interna de desenvolvedor e contribuo para o Catalyst, com Golden Paths reutilizáveis, catálogos de infraestrutura e guardrails de conformidade.</p>
+					</div>
 				</div>
-				<div class="prose">
-					<p>
-						Sou executivo de arquitetura de soluções e líder de plataforma. Lidero transformações corporativas
-						em nuvem e iniciativas de <strong>platform-as-a-product</strong>, aproximando a estratégia de negócio
-						do trabalho diário dos times de engenharia.
-					</p>
-					<p>
-						Minha experiência na <strong>F1RST / Santander</strong>, na <strong>AWS</strong> e na
-						<strong>Accenture</strong> abrange arquitetura multi-cloud, plataformas internas de desenvolvedor,
-						modernização de aplicações e entrega de software assistida por IA.
-					</p>
-					<p>
-						Acredito que boas plataformas são produto: existem para que desenvolvedores entreguem valor com
-						autosserviço, governança embutida e menos atrito. Com IA, o mesmo vale: requisitos estruturados,
-						governança técnica e revisão humana em cada etapa.
-					</p>
+
+				<div class="stats">
+					<div class="stat">
+						<p class="stat__value">30 dias <span aria-hidden="true">→</span> 2 dias</p>
+						<p class="stat__label">Ciclo de provisionamento de infraestrutura</p>
+					</div>
+					<div class="stat">
+						<p class="stat__value">90 dias <span aria-hidden="true">→</span> 1h</p>
+						<p class="stat__label">Preparação de ambientes para provas de conceito</p>
+					</div>
+					<div class="stat">
+						<p class="stat__value">105 dias <span aria-hidden="true">→</span> 24h</p>
+						<p class="stat__label">Implantação de agentes de IA generativa com Amazon Bedrock</p>
+					</div>
+					<div class="stat">
+						<p class="stat__value">100+ <span aria-hidden="true">→</span> 1</p>
+						<p class="stat__label">Pipelines consolidadas em um único control plane</p>
+					</div>
+				</div>
+				<p class="source">Fonte: <a href="https://aws.amazon.com/blogs/architecture/digital-transformation-at-santander-how-platform-engineering-is-revolutionizing-cloud-infrastructure/" target="_blank" rel="noopener">AWS Architecture Blog</a></p>
+			</div>
+		</section>
+
+		<!-- Palestras e publicações -->
+		<section id="palestras" class="section">
+			<div class="container">
+				<p class="kicker">Comunidade</p>
+				<h2 class="section__title">Palestras e publicações</h2>
+				<p class="section__intro">Compartilho o que aprendemos construindo plataformas e adotando IA em escala no setor financeiro.</p>
+
+				<div class="talks">
+					<article class="talk">
+						<a class="talk__media" href="https://youtu.be/op0s7UNeHm0" target="_blank" rel="noopener" aria-label="Assistir à palestra do TDC no YouTube">
+							<img src="https://i.ytimg.com/vi/op0s7UNeHm0/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+							<span class="talk__play" aria-hidden="true"></span>
+						</a>
+						<div class="talk__body">
+							<p class="talk__event">TDC São Paulo 2026</p>
+							<h3 class="talk__title"><span class="nw">AI-DLC</span>: como industrializar o ciclo de vida de software no mundo agêntico (sem virar refém da IA)</h3>
+							<p class="talk__desc"><span class="nw">AI-DLC</span> e a industrialização do ciclo de vida de software em um ambiente orientado por agentes. Com Donato Azevedo.</p>
+							<a class="link" href="https://youtu.be/op0s7UNeHm0" target="_blank" rel="noopener">Assistir no YouTube <span aria-hidden="true">→</span></a>
+						</div>
+					</article>
+
+					<article class="talk">
+						<a class="talk__media" href="https://youtu.be/qkqchHq2R0Y" target="_blank" rel="noopener" aria-label="Assistir à palestra do KCD no YouTube">
+							<img src="https://i.ytimg.com/vi/qkqchHq2R0Y/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+							<span class="talk__play" aria-hidden="true"></span>
+						</a>
+						<div class="talk__body">
+							<p class="talk__event">KCD São Paulo 2026 · Kubernetes Community Days</p>
+							<h3 class="talk__title">Do Ticket ao GitOps: reduzindo o deploy de dias para minutos</h3>
+							<p class="talk__desc">A migração de chamados para GitOps e a aceleração da entrega de infraestrutura no Santander.</p>
+							<a class="link" href="https://youtu.be/qkqchHq2R0Y" target="_blank" rel="noopener">Assistir no YouTube <span aria-hidden="true">→</span></a>
+						</div>
+					</article>
+				</div>
+
+				<ul class="pubs">
+					<li class="pub">
+						<p class="talk__event">AWS Architecture Blog · coautor · 2026</p>
+						<h3 class="pub__title">Digital transformation at Santander: How Platform Engineering is revolutionizing cloud infrastructure</h3>
+						<div class="pub__links">
+							<a class="link" href="https://aws.amazon.com/blogs/architecture/digital-transformation-at-santander-how-platform-engineering-is-revolutionizing-cloud-infrastructure/" target="_blank" rel="noopener">Read in English <span aria-hidden="true">→</span></a>
+							<a class="link" href="https://aws.amazon.com/pt/blogs/aws-brasil/transformacao-digital-no-santander-como-a-engenharia-de-plataforma-esta-revolucionando-a-infraestrutura-cloud/" target="_blank" rel="noopener">Ler em português <span aria-hidden="true">→</span></a>
+						</div>
+					</li>
+					<li class="pub">
+						<p class="talk__event">AWS Summit São Paulo 2025</p>
+						<h3 class="pub__title">O caso de engenharia de plataforma do Santander</h3>
+						<p class="pub__desc">Apresentação do Catalyst e de como a plataforma mudou o provisionamento de infraestrutura no banco.</p>
+					</li>
+				</ul>
+
+				<!-- Para organizadores -->
+				<div class="kit" id="organizadores">
+					<div class="kit__intro">
+						<h3>Para organizadores de eventos</h3>
+						<p>Temas que costumo apresentar:</p>
+						<ul class="topics">
+							<li>Engenharia de plataforma e platform-as-a-product</li>
+							<li>Do ticket ao GitOps: autosserviço com Kubernetes e Crossplane</li>
+							<li>Governança e conformidade com policy as code</li>
+							<li><span class="nw">AI-DLC</span>: desenvolvimento orientado por IA com revisão humana</li>
+						</ul>
+						<div class="kit__actions">
+							<a class="btn btn--primary" href="https://sessionize.com/julio-bando/" target="_blank" rel="noopener">Perfil no Sessionize</a>
+							<a class="btn btn--ghost" href="img/julio-bando.jpg" download="julio-bando.jpg">Baixar foto</a>
+						</div>
+					</div>
+					<div class="kit__bios">
+						<div class="bio">
+							<div class="bio__head">
+								<h4>Bio curta</h4>
+								<button type="button" class="copy" data-copy="bio-curta">Copiar</button>
+							</div>
+							<p id="bio-curta">Julio Bando é Senior Expert Architect na F1RST / Santander, onde lidera iniciativas de engenharia de plataforma e de desenvolvimento orientado por IA (<span class="nw">AI-DLC</span>).</p>
+						</div>
+						<div class="bio">
+							<div class="bio__head">
+								<h4>Bio completa</h4>
+								<button type="button" class="copy" data-copy="bio-longa">Copiar</button>
+							</div>
+							<p id="bio-longa">Julio Bando é Senior Expert Architect na F1RST / Santander, com mais de 16 anos de experiência em arquitetura de soluções nos setores financeiro, varejo e telecomunicações. Lidera iniciativas de plataforma interna de desenvolvedor com Kubernetes, Amazon EKS, Crossplane, Argo CD e Open Policy Agent, além da adoção do <span class="nw">AI-DLC</span> nos times de engenharia. Antes, foi Solutions Architect na AWS e Digital Business Integration Senior Manager na Accenture. É coautor no AWS Architecture Blog e já palestrou no TDC, no KCD São Paulo e no AWS Summit São Paulo.</p>
+						</div>
+					</div>
 				</div>
 			</div>
 		</section>
@@ -90,7 +247,8 @@
 		<!-- Trajetória -->
 		<section id="trajetoria" class="section section--alt">
 			<div class="container">
-				<h2 class="section__title"><span>02</span> Trajetória</h2>
+				<p class="kicker">Carreira</p>
+				<h2 class="section__title">Trajetória</h2>
 				<p class="section__intro">De análise de dados e consultoria à liderança de arquitetura e plataforma.</p>
 
 				<ol class="timeline">
@@ -105,8 +263,8 @@
 								<li>Lidero o desenho e o alinhamento da arquitetura em nuvem e da engenharia de plataforma multi-cloud para implantação de software e infraestrutura.</li>
 								<li>Lidero iniciativas de plataforma interna de desenvolvedor para infraestrutura bancária crítica, com Kubernetes, Amazon EKS, Crossplane e Argo CD, oferecendo provisionamento em autosserviço e Golden Paths reutilizáveis.</li>
 								<li>Combino GitOps, catálogos de infraestrutura e guardrails com Open Policy Agent para entregas governadas, seguras e em conformidade.</li>
-								<li>Contribuo para o Catalyst, plataforma de deploy em nuvem do Santander. Resultados publicados no AWS Architecture Blog: provisionamento de 30 para 2 dias e preparação de provas de conceito de 90 dias para 1 hora.</li>
-								<li>Liderei a implementação do AI-DLC nos fluxos das equipes, com requisitos estruturados, planejamento, governança técnica e portões de revisão humana.</li>
+								<li>Contribuo para o Catalyst, plataforma de deploy em nuvem do Santander, com resultados publicados no AWS Architecture Blog.</li>
+								<li>Liderei a implementação do <span class="nw">AI-DLC</span> nos fluxos das equipes, com requisitos estruturados, planejamento, governança técnica e portões de revisão humana.</li>
 							</ul>
 						</div>
 					</li>
@@ -153,124 +311,11 @@
 			</div>
 		</section>
 
-		<!-- Impacto -->
-		<section id="impacto" class="section">
-			<div class="container">
-				<h2 class="section__title"><span>03</span> Impacto em destaque</h2>
-				<p class="section__intro">
-					Resultados do Catalyst, plataforma de engenharia do Santander, publicados no blog da AWS.
-				</p>
-				<div class="stats">
-					<div class="stat">
-						<p class="stat__value">30 dias <span>→</span> 2 dias</p>
-						<p class="stat__label">Ciclo de provisionamento de infraestrutura</p>
-					</div>
-					<div class="stat">
-						<p class="stat__value">90 dias <span>→</span> 1h</p>
-						<p class="stat__label">Preparação de ambientes para provas de conceito</p>
-					</div>
-					<div class="stat">
-						<p class="stat__value">105 dias <span>→</span> 24h</p>
-						<p class="stat__label">Implantação de agentes de IA generativa com Amazon Bedrock</p>
-					</div>
-					<div class="stat">
-						<p class="stat__value">100+ <span>→</span> 1</p>
-						<p class="stat__label">Pipelines consolidadas em um único control plane</p>
-					</div>
-				</div>
-
-				<div class="arch">
-					<div class="arch__head">
-						<span class="dot"></span><span class="dot"></span><span class="dot"></span>
-						<code>catalyst/control-plane</code>
-					</div>
-					<div class="arch__body">
-						<div class="arch__item">
-							<h3>Developer Portal</h3>
-							<p>Interface única e in-house para provisionar e gerenciar recursos em autosserviço.</p>
-						</div>
-						<div class="arch__item">
-							<h3>Control Plane no Amazon EKS</h3>
-							<p>Crossplane como provisionador universal e declarativo, preparado para múltiplos provedores.</p>
-						</div>
-						<div class="arch__item">
-							<h3>GitOps com Argo CD</h3>
-							<p>Sincronização contínua de stacks de aplicações e configurações.</p>
-						</div>
-						<div class="arch__item">
-							<h3>Policies com OPA</h3>
-							<p>Catálogo central de políticas que garante segurança e conformidade em toda operação.</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- Palestras e publicações -->
-		<section id="palestras" class="section section--alt">
-			<div class="container">
-				<h2 class="section__title"><span>04</span> Palestras &amp; publicações</h2>
-				<p class="section__intro">
-					Compartilho com a comunidade o que aprendemos construindo plataformas e adotando IA em escala.
-				</p>
-
-				<div class="talks">
-					<article class="talk">
-						<a class="talk__media" href="https://youtu.be/op0s7UNeHm0" target="_blank" rel="noopener" aria-label="Assistir à palestra do TDC no YouTube">
-							<img src="https://i.ytimg.com/vi/op0s7UNeHm0/hqdefault.jpg" alt="Miniatura do vídeo da palestra no TDC São Paulo 2026" loading="lazy" width="480" height="360">
-							<span class="talk__play" aria-hidden="true"></span>
-						</a>
-						<div class="talk__body">
-							<p class="talk__event">TDC São Paulo 2026 · The Developer's Conference</p>
-							<h3 class="talk__title">AI-DLC: como industrializar o ciclo de vida de software no mundo agêntico (sem virar refém da IA)</h3>
-							<p class="talk__desc">AI-DLC e a industrialização do ciclo de vida de software em um ambiente orientado por agentes. Com Donato Azevedo.</p>
-							<a class="link" href="https://youtu.be/op0s7UNeHm0" target="_blank" rel="noopener">Assistir no YouTube →</a>
-						</div>
-					</article>
-
-					<article class="talk">
-						<a class="talk__media" href="https://youtu.be/qkqchHq2R0Y" target="_blank" rel="noopener" aria-label="Assistir à palestra do KCD no YouTube">
-							<img src="https://i.ytimg.com/vi/qkqchHq2R0Y/hqdefault.jpg" alt="Miniatura do vídeo da palestra no KCD São Paulo 2026" loading="lazy" width="480" height="360">
-							<span class="talk__play" aria-hidden="true"></span>
-						</a>
-						<div class="talk__body">
-							<p class="talk__event">KCD São Paulo 2026 · Kubernetes Community Days</p>
-							<h3 class="talk__title">Do Ticket ao GitOps: reduzindo o deploy de dias para minutos</h3>
-							<p class="talk__desc">A migração de chamados para GitOps e a aceleração da entrega de infraestrutura no Santander.</p>
-							<a class="link" href="https://youtu.be/qkqchHq2R0Y" target="_blank" rel="noopener">Assistir no YouTube →</a>
-						</div>
-					</article>
-
-					<article class="talk talk--wide">
-						<div class="talk__body">
-							<p class="talk__event">AWS Architecture Blog · coautor</p>
-							<h3 class="talk__title">Digital transformation at Santander: How Platform Engineering is revolutionizing cloud infrastructure</h3>
-							<p class="talk__desc">
-								Escrito com arquitetos da AWS. O artigo mostra a arquitetura do Catalyst, os casos de uso
-								(IA generativa, plataforma de dados e orquestração de processos) e os resultados obtidos.
-							</p>
-							<div class="talk__links">
-								<a class="link" href="https://aws.amazon.com/blogs/architecture/digital-transformation-at-santander-how-platform-engineering-is-revolutionizing-cloud-infrastructure/" target="_blank" rel="noopener">Read in English →</a>
-								<a class="link" href="https://aws.amazon.com/pt/blogs/aws-brasil/transformacao-digital-no-santander-como-a-engenharia-de-plataforma-esta-revolucionando-a-infraestrutura-cloud/" target="_blank" rel="noopener">Ler em português →</a>
-							</div>
-						</div>
-					</article>
-
-					<article class="talk talk--wide talk--compact">
-						<div class="talk__body">
-							<p class="talk__event">AWS Summit São Paulo 2025</p>
-							<h3 class="talk__title">O caso de engenharia de plataforma do Santander</h3>
-							<p class="talk__desc">Apresentação do Catalyst e de como a plataforma mudou o provisionamento de infraestrutura no banco.</p>
-						</div>
-					</article>
-				</div>
-			</div>
-		</section>
-
 		<!-- Competências -->
 		<section id="competencias" class="section">
 			<div class="container">
-				<h2 class="section__title"><span>05</span> Competências</h2>
+				<p class="kicker">Expertise</p>
+				<h2 class="section__title">Competências</h2>
 				<div class="skills">
 					<div class="skill">
 						<h3>Liderança</h3>
@@ -302,7 +347,7 @@
 					<div class="skill">
 						<h3>Engenharia Assistida por IA</h3>
 						<ul>
-							<li>AI-DLC</li>
+							<li><span class="nw">AI-DLC</span></li>
 							<li>Fluxos de agentes</li>
 							<li>Especificações estruturadas</li>
 							<li>Portões de revisão humana</li>
@@ -342,20 +387,20 @@
 			<div class="container">
 				<h2 class="contact__title">Vamos conversar?</h2>
 				<p class="contact__text">
-					Topo trocar ideias sobre engenharia de plataforma, arquitetura cloud, AI-DLC, convites para palestras e colaborações.
+					Aberto a conversas sobre engenharia de plataforma, arquitetura cloud e <span class="nw">AI-DLC</span>, convites para palestras e colaborações.
 				</p>
 				<div class="socials">
-					<a href="https://www.linkedin.com/in/bandojulio" target="_blank" rel="noopener" aria-label="LinkedIn">
+					<a class="btn btn--primary" href="https://www.linkedin.com/in/bandojulio" target="_blank" rel="noopener">
 						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-						<span>LinkedIn</span>
+						LinkedIn
 					</a>
-					<a href="https://github.com/bandojulio" target="_blank" rel="noopener" aria-label="GitHub">
-						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg>
-						<span>GitHub</span>
-					</a>
-					<a href="https://sessionize.com/julio-bando/" target="_blank" rel="noopener" aria-label="Perfil de palestrante no Sessionize">
+					<a class="btn btn--ghost" href="https://sessionize.com/julio-bando/" target="_blank" rel="noopener">
 						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
-						<span>Sessionize</span>
+						Sessionize
+					</a>
+					<a class="btn btn--ghost" href="https://github.com/bandojulio" target="_blank" rel="noopener">
+						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg>
+						GitHub
 					</a>
 				</div>
 			</div>
@@ -368,6 +413,44 @@
 		</div>
 	</footer>
 
-	<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+	<script>
+		document.getElementById('year').textContent = new Date().getFullYear();
+
+		// Alternância de tema (claro/escuro), respeitando a preferência do sistema por padrão
+		(function () {
+			var root = document.documentElement;
+			var btn = document.getElementById('theme-toggle');
+			var mq = window.matchMedia('(prefers-color-scheme: dark)');
+			function current() {
+				return root.getAttribute('data-theme') || (mq.matches ? 'dark' : 'light');
+			}
+			btn.addEventListener('click', function () {
+				var next = current() === 'dark' ? 'light' : 'dark';
+				root.setAttribute('data-theme', next);
+				try { localStorage.setItem('theme', next); } catch (e) {}
+			});
+		})();
+
+		// Botões de copiar bio
+		document.querySelectorAll('.copy').forEach(function (b) {
+			b.addEventListener('click', function () {
+				var text = document.getElementById(b.dataset.copy).textContent.trim();
+				var done = function () {
+					b.textContent = 'Copiado';
+					setTimeout(function () { b.textContent = 'Copiar'; }, 2000);
+				};
+				if (navigator.clipboard) {
+					navigator.clipboard.writeText(text).then(done);
+				} else {
+					var r = document.createRange();
+					r.selectNodeContents(document.getElementById(b.dataset.copy));
+					var s = window.getSelection();
+					s.removeAllRanges(); s.addRange(r);
+					document.execCommand('copy');
+					done();
+				}
+			});
+		});
+	</script>
 </body>
 </html>
