@@ -154,6 +154,16 @@ button { font: inherit; color: inherit; }
 
 .nav__cta:hover { border-color: var(--accent); }
 
+.nav__lang {
+	font-family: var(--mono);
+	font-size: 0.82rem;
+	font-weight: 500;
+	color: var(--text) !important;
+	padding: 6px 4px;
+}
+
+.nav__lang:hover { color: var(--accent) !important; }
+
 .theme-toggle {
 	display: inline-grid;
 	place-items: center;
@@ -586,6 +596,8 @@ button { font: inherit; color: inherit; }
 	background: var(--accent);
 }
 
+.kit__note { margin: -12px 0 22px; font-size: 0.9rem; color: var(--muted); }
+
 .kit__actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 .kit__bios { display: grid; gap: 16px; align-content: start; }
@@ -839,7 +851,7 @@ button:focus-visible {
 }
 
 @media (max-width: 720px) {
-	.nav__links a:not(.nav__cta) { display: none; }
+	.nav__links a:not(.nav__cta):not(.nav__lang) { display: none; }
 	.nav__links { gap: 10px; }
 	.hero { padding: 48px 0 56px; }
 	.hero__grid { grid-template-columns: 1fr; gap: 28px; }
